@@ -1,0 +1,37 @@
+﻿column,description,unit_or_values,source_note
+date,Calendar date,YYYY-MM-DD,Team-supplied processed panel; see README for provenance limits
+city,City name in Chinese,text,Team-supplied processed panel; see README for provenance limits
+city_en,City name in English,text,Team-supplied processed panel; see README for provenance limits
+AQI,Daily air quality index,index points,Team-supplied processed panel; see README for provenance limits
+primary_pollutant,Pollutant identified as primary for the daily AQI,text,Team-supplied processed panel; see README for provenance limits
+PM2.5,Fine particulate matter concentration,µg/m³,Team-supplied processed panel; see README for provenance limits
+PM10,Particulate matter concentration,µg/m³,Team-supplied processed panel; see README for provenance limits
+SO2,Sulfur dioxide concentration,µg/m³,Team-supplied processed panel; see README for provenance limits
+NO2,Nitrogen dioxide concentration,µg/m³,Team-supplied processed panel; see README for provenance limits
+O3_MDA8,Ozone daily maximum eight-hour average,µg/m³,Team-supplied processed panel; see README for provenance limits
+CO,Carbon monoxide concentration,mg/m³; confirm against acquisition log,Team-supplied processed panel; see README for provenance limits
+AQI_hourly_max,Maximum hourly AQI value in the supplied daily panel,index points,Team-supplied processed panel; see README for provenance limits
+AQI_hourly_mean,Mean hourly AQI value in the supplied daily panel,index points,Team-supplied processed panel; see README for provenance limits
+complete_day,Source-provided flag for a complete daily record; exact rule unavailable,Boolean,Team-supplied processed panel; see README for provenance limits
+temp_mean,Daily mean air temperature,°C,Team-supplied processed panel; see README for provenance limits
+precip_mm,Daily precipitation,mm/day,Team-supplied processed panel; see README for provenance limits
+rain_day,Source-provided rainfall-day indicator; exact threshold unavailable,0/1,Team-supplied processed panel; see README for provenance limits
+rain_day_1mm,Indicator for a day with at least 1 mm of precipitation,0/1,Team-supplied processed panel; see README for provenance limits
+log_precip,Natural log of 1 + daily precipitation in mm,log(1 + mm),Team-supplied processed panel; see README for provenance limits
+wind_speed_ms,Daily mean wind speed,m/s,Team-supplied processed panel; see README for provenance limits
+wind_dir_deg,Wind direction,degrees,Team-supplied processed panel; see README for provenance limits
+wind_u,Derived wind vector component; convention requires source code,m/s,Team-supplied processed panel; see README for provenance limits
+wind_v,Derived wind vector component; convention requires source code,m/s,Team-supplied processed panel; see README for provenance limits
+rh_mean,Daily mean relative humidity,%,Team-supplied processed panel; see README for provenance limits
+year,Calendar year,integer,Team-supplied processed panel; see README for provenance limits
+month,Calendar month,1–12,Team-supplied processed panel; see README for provenance limits
+doy,Day of year,1–366,Team-supplied processed panel; see README for provenance limits
+weekday,"Weekday, Monday = 0",0–6,Team-supplied processed panel; see README for provenance limits
+is_weekend,Saturday/Sunday indicator,0/1,Team-supplied processed panel; see README for provenance limits
+sin1,First annual sine harmonic; exact denominator from source processing unavailable,unitless,Team-supplied processed panel; see README for provenance limits
+cos1,First annual cosine harmonic; exact denominator from source processing unavailable,unitless,Team-supplied processed panel; see README for provenance limits
+sin2,Second annual sine harmonic; exact denominator from source processing unavailable,unitless,Team-supplied processed panel; see README for provenance limits
+cos2,Second annual cosine harmonic; exact denominator from source processing unavailable,unitless,Team-supplied processed panel; see README for provenance limits
+monsoon,April–September monsoon-season indicator,0/1,Team-supplied processed panel; see README for provenance limits
+spring_festival,Source-provided Spring Festival indicator; exact dates require source code,0/1,Team-supplied processed panel; see README for provenance limits
+covid_2020,Source-provided early-2020 period indicator; exact dates require source code,0/1,Team-supplied processed panel; see README for provenance limits
